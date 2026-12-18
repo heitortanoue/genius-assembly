@@ -1,4 +1,4 @@
-# Genius game (Assembly ICMC)
+# Genius Game (Assembly ICMC)
 
 ![GitHub repo size](https://img.shields.io/github/repo-size/totoi690/org-arc?style=for-the-badge)
 
@@ -6,15 +6,15 @@
     <img src="https://cdn.dribbble.com/users/204955/screenshots/3168377/genius.png" alt="genius illustration" width="600" style="margin-left:auto; margin-right:auto">
 </div>
 
-> Projects from discipline SSC0902 (Computer organization and architecture), codes are written in the Assembly version of the [ICMC Processor](https://github.com/simoesusp/Processador-ICMC).
+> Projects from course SSC0902 (Computer Organization and Architecture), written in the Assembly language of the [ICMC Processor](https://github.com/simoesusp/Processador-ICMC).
 
-## 🤝 Colaboradores
+## 🤝 Contributors
 
 <table>
   <tr>
     <td align="center">
       <a href="#">
-        <img src="https://github.com/totoi690.png" width="100px;" alt="Foto de Heitor Tanoue no GitHub"/><br>
+        <img src="https://github.com/totoi690.png" width="100px;" alt="Heitor Tanoue's GitHub photo"/><br>
         <sub>
           <b>Heitor Tanoue</b>
         </sub>
@@ -22,7 +22,7 @@
     </td>
     <td align="center">
       <a href="#">
-        <img src="https://github.com/trizcard.png" width="100px;" alt="Foto de Beatriz Cardoso no GitHub"/><br>
+        <img src="https://github.com/trizcard.png" width="100px;" alt="Beatriz Cardoso's GitHub photo"/><br>
         <sub>
           <b>Beatriz Cardoso</b>
         </sub>
@@ -30,7 +30,7 @@
     </td>
     <td align="center">
       <a href="#">
-        <img src="https://github.com/bealomes.png" width="100px;" alt="Foto de Beatriz Lomes no GitHub"/><br>
+        <img src="https://github.com/bealomes.png" width="100px;" alt="Beatriz Lomes's GitHub photo"/><br>
         <sub>
           <b>Beatriz Lomes</b>
         </sub>
@@ -38,7 +38,7 @@
     </td>
     <td align="center">
       <a href="#">
-        <img src="https://github.com/pdrtorrente.png" width="100px;" alt="Foto de Pedro Torrente no GitHub"/><br>
+        <img src="https://github.com/pdrtorrente.png" width="100px;" alt="Pedro Torrente's GitHub photo"/><br>
         <sub>
           <b>Pedro Torrente</b>
         </sub>
@@ -48,6 +48,6 @@
 </table>
 
 
-## 📝 Licença
+## 📝 License
 
-Esse projeto está sob licença. Veja o arquivo [LICENÇA](LICENSE.md) para mais detalhes.
+This project is under a license. See the [LICENSE](LICENSE.md) file for more details.
